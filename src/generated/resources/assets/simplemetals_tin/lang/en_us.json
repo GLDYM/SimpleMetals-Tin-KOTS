@@ -1,0 +1,11 @@
+{
+  "block.simplemetals_tin.deepslate_tin_ore": "Deepslate Tin Ore",
+  "block.simplemetals_tin.raw_tin_block": "Block of Raw Tin",
+  "block.simplemetals_tin.tin_block": "Block of Tin",
+  "block.simplemetals_tin.tin_ore": "Tin Ore",
+  "item.simplemetals_tin.raw_tin": "Raw Tin",
+  "item.simplemetals_tin.tin_ingot": "Tin Ingot",
+  "item.simplemetals_tin.tin_nugget": "Tin Nugget",
+  "item.simplemetals_tin.tin_sheet": "Tin Sheet",
+  "itemGroup.simplemetals_tin": "Simple Metals: Tin"
+}

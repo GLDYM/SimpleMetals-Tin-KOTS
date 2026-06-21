@@ -1,0 +1,11 @@
+{
+  "block.simplemetals_tin.deepslate_tin_ore": "深层锡矿石",
+  "block.simplemetals_tin.raw_tin_block": "粗锡块",
+  "block.simplemetals_tin.tin_block": "锡块",
+  "block.simplemetals_tin.tin_ore": "锡矿石",
+  "item.simplemetals_tin.raw_tin": "粗锡",
+  "item.simplemetals_tin.tin_ingot": "锡锭",
+  "item.simplemetals_tin.tin_nugget": "锡粒",
+  "item.simplemetals_tin.tin_sheet": "锡板",
+  "itemGroup.simplemetals_tin": "简单金属：锡"
+}
